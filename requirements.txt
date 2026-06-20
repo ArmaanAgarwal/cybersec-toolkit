@@ -1,0 +1,20 @@
+# Core data / ML
+numpy
+pandas
+scikit-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Interactive dashboard / notebook
+ipywidgets
+ipython
+jupyter
+
+# Lightweight API layer
+flask
+
+# Progress bars
+tqdm
