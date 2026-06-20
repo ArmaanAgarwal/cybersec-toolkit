@@ -25,3 +25,7 @@ cyber_model.log
 Thumbs.db
 .vscode/
 .idea/
+
+# editor backups / scratch
+*.bak
+*.old
